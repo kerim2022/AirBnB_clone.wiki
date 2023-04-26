@@ -1,1 +1,1 @@
-Welcome to the AirBnB_clone wiki!
+![icon.png](https://s3.amazonaws.com/intranet-projects-files/holbertonschool-higher-level_programming+/268/icon.png)
